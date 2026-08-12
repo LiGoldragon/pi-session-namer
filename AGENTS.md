@@ -14,3 +14,10 @@ Validation surfaces:
 Do not add runtime network calls, persistent session state, or secret handling
 outside the existing background Pi child naming path without updating the
 architecture and package checks.
+
+## Protos estate status
+
+Protos estate scope: out of scope
+Stack: not applicable
+Role: session tool
+This is scope metadata, not a stack.
